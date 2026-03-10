@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Tracker</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<header>
+  <h1>Ginásio</h1>
+
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+ 
+  <div class="auth" id="navMenu">
+    <a href="about.html" data-filter="Todos">Todos</a>
+    <a href="login.html" data-filter="Peito">Peito</a>
+    <a href="login.html" data-filter="Triceps">Triceps</a>
+    <a href="login.html" data-filter="Ombro">Ombro</a>
+    <a href="registo.html" data-filter="Costas">Costas</a>
+    <a href="login.html" data-filter="Biceps">Biceps</a>
+    <a href="registo.html" data-filter="Pernas">Pernas</a>
+  </div>
+</header>
+
+<body>
+
+
+  <div class="cards">
+    <div class="card" data-aos="fade-up" data-aos-duration="700">
+      <img src="images/supino_maquina_inclinado.png" alt="Imagem 1">
+      <div class="card-content">
+        <h2>Supino máquina inclinado</h2>
+        <a href="#" class="open-modal" 
+        data-filter="Peito"
+        data-title="Supino Máquina Inclinado"
+        data-img="images/gif/supino_maquina_inclinado.gif" 
+        data-section="Peito"
+        data-info="
+   Carga atual: 15Kg<br><br>
+   ">
+          Ver mais
+        </a>
+
+
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="900">
+      <img src="images/supino_inclinado_halteres.png" alt="Imagem 2">
+      <div class="card-content">
+        <h2>Supino Inclinado com Halteres</h2>
+        <a href="#" class="open-modal" 
+        data-filter="Peito"
+        data-title="Supino Inclinado Halteres"
+          data-img="images/gif/supino_inclinado_halteres.gif" 
+               data-section="Peito"
+          data-info="
+   <!-- Início: 5Kg<br> -->
+   Carga atual: 10Kg<br><br>
+   <!-- Músculos: Peito superior, ombros, tríceps -->
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="1100">
+      <img src="images/cruxifixo_peito.png" alt="Imagem 3">
+      <div class="card-content">
+        <h2>Crucifixo (Peito)</h2>
+        <a href="#" class="open-modal" 
+        data-filter="Peito"
+        data-title="Crucifixo (Peito)" 
+        data-img="images/gif/cruxifixo_peito.gif"
+             data-section="Peito"
+          data-info="
+    Carga atual: 25Kg<br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="1300">
+      <img src="images/supino_maquina.png" alt="Imagem 4">
+      <div class="card-content">
+        <h2>Supino Reto Máquina</h2>
+        <a href="#" class="open-modal" 
+        data-filter="Peito"
+        data-title="Supino Reto Máquina"
+        data-img="images/gif/supino_maquina.gif"
+             data-section="Peito"
+          data-info="
+   Carga atual: 45Kg<br><br>
+   ">
+          Ver mais
+        </a>
+
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="1500">
+      <img src="images/ombro_maquina.png" alt="Imagem 5">
+      <div class="card-content">
+        <h2>Ombro máquina Inclinado</h2>
+        <a href="#" class="open-modal" 
+        data-filter="Ombro"
+        data-title="Ombro máquina Inclinado" 
+        data-img="images/gif/ombro_maquina.gif"
+             data-section="Ombro"
+          data-info="
+   Preciso anotar
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="1700">
+      <img src="images/cruxifixo_costas.png" alt="Imagem 7">
+      <div class="card-content">
+        <h2>Crucifixo (Costas)</h2>
+        <a href="#" class="open-modal"
+        data-filter="Costas"
+         data-title="Crucifixo (Costas)"
+          data-img="images/gif/cruxifixo_costas.gif"
+               data-section="Costas"
+          data-info="
+Preciso anotar
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="1900">
+      <img src="images/triceps_polia.png" alt="Imagem 8">
+      <div class="card-content">
+        <h2>Triceps Polia</h2>
+        <a href="#" class="open-modal"
+        data-filter="Triceps"
+         data-title="Triceps Polia"
+          data-img="images/gif/triceps_polia.gif"
+               data-section="Triceps"
+           data-info="
+Carga atual: 24Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+      <img src="images/triceps_frances_polia.png" alt="Imagem 9">
+      <div class="card-content">
+        <h2>Tricep Francês Polia</h2>
+        <a href="#" class="open-modal"
+        data-filter="Triceps"
+         data-title="Tricep Francês Polia"
+          data-img="images/gif/triceps_frances_polia.gif"
+               data-section="Triceps"
+          data-info="
+Carga atual: 5Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+      <img src="images/bicep_polia.png" alt="Imagem 10">
+      <div class="card-content">
+        <h2>Bicep Polia</h2>
+        <a href="#" class="open-modal"
+        data-filter="Biceps"
+         data-title="Bicep Polia" 
+         data-img="images/gif/bicep_polia.gif"
+              data-section="Biceps"
+          data-info="
+Carga atual: 12Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+      <img src="images/bicep_martelo_halteres.png" alt="Imagem 11">
+      <div class="card-content">
+        <h2>Bicep Martelo com Halteres</h2>
+        <a href="#" class="open-modal"
+        data-filter="Biceps"
+         data-title="Bicep Martelo com Halteres"
+          data-img="images/gif/bicep_martelo_halteres.gif" 
+               data-section="Biceps"
+          data-info="
+Preciso anotar
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+      <img src="images/puxador_frente.png" alt="Imagem 10">
+      <div class="card-content">
+        <h2>Puxador Frente</h2>
+        <a href="#" class="open-modal"
+        data-filter="Costas"
+         data-title="Puxador Frente" 
+         data-img="images/gif/puxador_frente.gif"
+              data-section="Costas"
+         data-info="
+Carga atual: 36Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+      <img src="images/remada_sentado.png" alt="Imagem 11">
+      <div class="card-content">
+        <h2>Remada na Polia</h2>
+        <a href="#" class="open-modal"
+        data-filter="Costas"
+         data-title="Remada na Polia" 
+         data-img="images/gif/remada_sentado.gif"
+              data-section="Costas"
+          data-info="
+Carga atual: 28Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+      <img src="images/remada_cavalinho.png" alt="Imagem 12">
+      <div class="card-content">
+        <h2>Remada Cavalinho</h2>
+        <a href="#" class="open-modal"
+        data-filter="Costas"
+         data-title="Remada Cavalinho"
+          data-img="images/gif/remada_cavalinho.gif"
+               data-section="Costas"
+          data-info="
+Carga atual: 10Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+
+
+    <div class="card" data-aos="fade-up" data-aos-duration="2100">
+    <div class="card" >
+      <img src="images/remada_maquina.png" alt="Imagem 10">
+      <div class="card-content">
+        <h2>Remada Máquina</h2>
+        <a href="#" class="open-modal" 
+        data-filter="Costas"
+        data-title="Remada Máquina" 
+        data-img="images/gif/remada_maquina.gif"
+             data-section="Costas"
+         data-info="
+Carga atual: 20Kg<br><br>
+   ">
+          Ver mais
+        </a>
+      </div>
+    </div>
+    
+  </div>
+
+
+ 
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <button class="close-modal" id="closeModal">&times;</button>
+
+      <h2 id="modalTitle"></h2>
+      <img src="" alt="" id="modalImg">
+
+      <p id="modalInfo"></p>
+    </div>
+  </div>
+
+  <script src="script/modals.js"></script>
+  <script src="script/sections.js"></script>
+    <script src="script/menu.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,      // duração da animação (ms)
+    once: true,         // anima só uma vez
+    easing: 'ease-in-out'
+  });
+</script>
+
+
+</body>
+
+</html>
